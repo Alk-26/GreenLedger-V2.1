@@ -1,0 +1,8 @@
+#ecograb_v2.1
+├── database.py      # Database only (creates ecograb.db automatically)
+├── classifier.py    # Rule engine & form validation logic
+├── gui.py           # All HTML & CSS UI screens
+└── app.py           # Main server connecting everything
+
+
+#but from the explorer, it's not organised as that so just keep it be for now.
